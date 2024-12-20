@@ -1,4 +1,3 @@
-### Welcome to the java-concepts wiki!
 
 ## MultiThreading
 - [MultiThreading Theory](./Project-Notes.md)
