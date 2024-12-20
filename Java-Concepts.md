@@ -1,6 +1,4 @@
-Welcome to the java-concepts wiki!
-
-# Wiki Home
+### Welcome to the java-concepts wiki!
 
 ## MultiThreading
 - [MultiThreading Theory](./Project-Notes.md)
